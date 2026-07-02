@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "maratha": {
+      ".read":  true,
+      ".write": true,
+      "inventory": {
+        "$id": {
+          ".validate": "newData.hasChildren(['name','unit','qty','reorder','cost'])"
+        }
+      },
+      "sales": {
+        "$id": {
+          ".validate": "newData.hasChildren(['item','amount','date'])"
+        }
+      },
+      "expenses": {
+        "$id": {
+          ".validate": "newData.hasChildren(['amount','date','category'])"
+        }
+      }
+    }
+  }
+}
